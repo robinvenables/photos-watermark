@@ -1,0 +1,17 @@
+[watermark]
+name = "Robin Venables"
+
+[appearance]
+font = "/System/Library/Fonts/Supplemental/Chalkboard.ttc"
+font_ratio = 0.01
+colour = "#ffffff"
+opacity = 165
+margin_ratio = 0.02
+position = "bottom-right"
+
+[caption]
+font_ratio = 0.1
+margin_ratio = 0.05
+
+[output]
+directory = "~/Pictures/Watermark-Output"
